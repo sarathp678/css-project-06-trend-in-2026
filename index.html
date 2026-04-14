@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<title>Document</title>
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        poppins: ["Poppins", "sans-serif"],
+        orbitron:["Orbitron", "sans-serif"]
+      },
+    },
+  },
+};
+</script> 
+</head>
+
+<body>
+<main class="min-h-screen xl:overflow-hidden px-10">
+
+  <!-- navbar -->
+  <nav class="bg-white px-10 xl:px-40 py-5 flex justify-between items-center">
+    
+    
+    <img class="w-[150px] h-14 lg:h-20" src="./assets/logo.png" alt="image">
+
+    <ul class="hidden lg:flex items-center gap-6">
+      <li class="text-black font-bold text-xl font-orbitron underline cursor-pointer">Home</li>
+      <li class="text-black text-lg font-semibold font-orbitron cursor-pointer">Male</li>
+      <li class="text-black text-lg font-semibold font-orbitron cursor-pointer">Female</li>
+      <li class="text-black text-lg font-semibold font-orbitron cursor-pointer">FAQ</li>
+      <li class="text-black text-lg font-semibold font-orbitron cursor-pointer">About</li>
+    </ul>
+
+    <div class="flex items-center gap-2">
+      <i class="hidden lg:flex text-3xl fa-solid fa-magnifying-glass cursor-pointer"></i>  
+      <button class="hidden lg:flex font-poppins tracking-wider border-2 border-black px-10 py-2 rounded-md">
+        Search
+      </button>
+      <i class="lg:hidden text-3xl fa-brands fa-github" style="color: rgb(13, 13, 13);"></i>
+      <i class="lg:hidden text-2xl fa-solid fa-bars"></i>
+    </div>
+
+  </nav>
+
+
+  <img class="hidden xl:flex absolute top-40 left-[900px]" src="./assets/globe.png" alt="globe">
+  <img class="hidden xl:flex absolute top-60 right-[360px] " src="./assets/star.png" alt="star">
+
+  
+  <section class="flex flex-col xl:flex-row xl:items-start items-center">
+  
+
+    <!-- left -->
+    <div class="xl:w-1/4 mt-[-210px] xl:mt-[30px] pl-16 h-[200px] xl:pl-60 ">
+      <div class="w-96 relative">
+
+        <img class="hidden xl:flex h-[480px] relative z-10 top-40" src="./assets/squares.png" alt="image"> 
+       
+
+        <img class="h-[400px] xl:h-[560px] absolute top-52 xl:top-4 right-20 z-20 py-2" src="./assets/Image.png" alt="image"> 
+        
+
+      </div>
+    </div>
+
+    <!-- right -->
+
+     <div class="w-full xl:w-3/4 flex flex-col items-center pt-[140px] xl:p-[100px]">
+      <h1 class="text-4xl text-center xl:text-6xl font-bold font-orbitron mt-[300px] xl:mt-[100px]">
+        What's Trend in 2026?
+      </h1>
+
+      <p class=" font-poppins lg:text-xl text-slate-600 xl:w-[810px] mt-4 text-center">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. ipsum inventore rerum adipisci suscipit cum! Nesciunt, id culpa? Deserunt labore debitis, voluptas quam vel harum aperiam? Voluptatem, optio vero
+      </p>
+      
+      <div class="flex flex-col xl:flex-row gap-4 mt-8 mb-8">
+        <input type="Email" placeholder="Email Address"class="border-2 rounded-xl py-1 border-black font-orbitron text-center placeholder-slate-600 font-bold">
+        
+        
+        <button class="border-2 bg-black text-white rounded-xl px-4 py-1 font-orbitron">JOIN NOW</button> 
+        
+      </div>
+
+      <p class="font-poppins text-slate-500 cursor-pointer">Contact us</p>
+      
+    <div class="flex gap-2 p-5">
+        <img class="cursor-pointer" src="./assets/Group.png" alt="facebook">
+        <img class="cursor-pointer" src="./assets/Group (1).png" alt="messenger">
+        <img class="cursor-pointer" src="./assets/Group (2).png" alt="instagram">
+        <img class="cursor-pointer" src="./assets/Group (3).png" alt="whatsapp">
+        </div>
+    </div>
+     
+
+      
+      
+
+    
+
+  </section>
+
+</main>
+</body>
+</html>
