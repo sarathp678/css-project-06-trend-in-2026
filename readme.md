@@ -4,6 +4,11 @@ A modern, responsive landing page built using **HTML** and **Tailwind CSS**. Thi
 
 ---
 
+[live@]( https://sarathp678.github.io/css-project-06-trend-in-2026/)
+
+
+
+![screenshot](./Screenshot%202026-04-14%20021652.png)
 ## 🚀 Features
 
 * ✅ Fully responsive layout (Mobile → Desktop)
